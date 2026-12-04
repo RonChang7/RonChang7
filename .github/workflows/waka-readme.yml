@@ -11,10 +11,13 @@ jobs:
   update-readme:
     name: Update Readme with Metrics
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: athul/waka-readme@master
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
           TIME_RANGE: last_7_days
           IGNORED_LANGUAGES: Other
+          AUTHOR_NAME: Ron
+          AUTHOR_EMAIL: 43362269+RonChang7@users.noreply.github.com
