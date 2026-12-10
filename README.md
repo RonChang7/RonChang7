@@ -19,10 +19,10 @@ A passionate frontend developer from Taiwan🇹🇼, living in Taipei.
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     4 hrs 39 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.96 %
-HTML         49 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 %
-Diff         15 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.02 %
-Vue          14 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.02 %
+Markdown     3 hrs 26 mins         █████░░░░░░░░░░░░░░░░░░░░   19.95 %
+HTML         55 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.34 %
+YAML         14 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.40 %
+TypeScript   6 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 %
 ```
 
 <!--END_SECTION:waka-->
