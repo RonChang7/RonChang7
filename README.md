@@ -19,9 +19,9 @@ A passionate frontend developer from Taiwan🇹🇼, living in Taipei.
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown   2 hrs 18 mins         █████▓░░░░░░░░░░░░░░░░░░░   22.04 %
-Python     26 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 %
-Bash       8 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.42 %
+Markdown   2 hrs 18 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.87 %
+Python     26 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 %
+Bash       8 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.41 %
 Text       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 ```
 
