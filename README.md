@@ -7,6 +7,7 @@ A web engineer from Taiwan🇹🇼. My main strength is frontend with Nuxt and T
 ## 💼 What I do
 
 - **Build**: Nuxt websites and admin systems in a pnpm monorepo, deployed with Docker
+- **Maintain**: worked with PHP code when maintaining existing projects in a past job
 - **Plan**: write requirement specs and API contracts, break work into tasks, and check the results before delivery
 - **Improve**: use Claude Code to review spec pull requests automatically, so problems are found before coding starts
 
